@@ -1,0 +1,14 @@
+h1{
+    background-color: cyan;
+    color: white;
+    padding: 100px, 100px;
+    margin: 50px, 40px,;
+}
+#play{
+    background-color: blue;
+}
+.play2{
+    background-color: red;
+    font-style: italic;
+    color: wheat;
+}
